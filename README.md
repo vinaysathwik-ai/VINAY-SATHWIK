@@ -95,13 +95,8 @@ git push origin main
 
 ---
 
-## 📸 Preview
 
-(Add screenshots of your portfolio here)
-
----
-
-## 📬 Contact
+##  Contact
 
 *  Email: [vinaysathwik.m@gmail.com](mailto:vinaysathwik.m@gmail.com)
 *  LinkedIn: your-linkedin-profile
